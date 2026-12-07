@@ -113,8 +113,9 @@ const CHARS: &[char] = &[
     'm', 'n', 'p', 'q', 'r', 's', 't', 'u', 'v', 'w', 'x', 'y', 'z',
 ];
 
-pub const RENDEZVOUS_SERVERS: &[&str] = &["rs-ny.rustdesk.com"];
-pub const RS_PUB_KEY: &str = "OeVuKk5nlHiXp+APNn0Y3pC1Iwpwn44JGqrQCsWqmBw=";
+// 自建部署:默认服务器指向自有服务器,公钥为自建 hbbs 的 id_ed25519.pub
+pub const RENDEZVOUS_SERVERS: &[&str] = &["192.168.1.114"];
+pub const RS_PUB_KEY: &str = "GndBSwqJ4sOK0TpaKGihONr4ZwiN2vohc7ExupJt+ic=";
 
 pub const RENDEZVOUS_PORT: i32 = 21116;
 pub const RELAY_PORT: i32 = 21117;
